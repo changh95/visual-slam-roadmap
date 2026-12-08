@@ -408,6 +408,7 @@ I made this roadmap to share my thoughts and experience on studying Visual-SLAM,
 | [**SAM**](level-05-deep-learning/sam.md) | [Kirillov 2023](https://arxiv.org/abs/2304.02643) | Segment Anything, prompt-based, Foundation Model |
 | [**SAM 2**](level-05-deep-learning/sam-2.md) | [Meta 2024](https://arxiv.org/abs/2408.00714) | Video segmentation, Memory Attention, temporal consistency |
 | [**SAM 3**](level-05-deep-learning/sam-3.md) | [Carion 2025](https://arxiv.org/abs/2511.16719) | Promptable concept segmentation (noun-phrase / exemplar prompts), presence head, detector + memory-based video tracker |
+| [**SAM 3.1**](level-05-deep-learning/sam-3-1.md) | [Meta 2026](https://huggingface.co/facebook/sam3.1) | Object Multiplex — joint multi-object tracking in fixed-capacity buckets, ~7x faster at 128 objects, batched inference |
 | [**Grounding DINO**](level-05-deep-learning/grounding-dino.md) | [Liu 2023](https://arxiv.org/abs/2303.05499) | Text-prompted detection → SAM pipeline (Grounded SAM) |
 | [**Open-YOLO 3D**](level-05-deep-learning/open-yolo-3d.md) | [Boudjoghra 2024](https://arxiv.org/abs/2406.02548) | 2D open-vocab detection → 3D instance seg, 16× faster |
 

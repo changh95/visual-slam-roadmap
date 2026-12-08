@@ -44,3 +44,4 @@ Open-vocabulary mapping pipelines like ConceptGraphs currently bolt together a g
 - [Grounding DINO](grounding-dino.md) — prior open-set text-prompted detection, a baseline here
 - [DETR](detr.md) — the query-based detection paradigm behind the SAM 3 detector
 - [ConceptGraphs](conceptgraphs.md) — open-vocabulary object-level mapping that this class of model feeds
+- [SAM 3.1](sam-3-1.md) — the multiplexed, ~7x faster video release of this model
